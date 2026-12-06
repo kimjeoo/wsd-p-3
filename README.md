@@ -9,11 +9,11 @@ Docker 이미지와 컨테이너 실행, 격리, 버전 변경을 실습하였�
 
 ```text
 .
-├── .gitignore
 ├── .dockerignore
+├── .gitignore
 ├── Dockerfile
-├── index.html
-└── README.md
+├── README.md
+└── index.html
 ```
 
 
